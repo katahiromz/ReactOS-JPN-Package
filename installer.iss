@@ -2,7 +2,7 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "ReactOS JPN Package"
-#define MyAppVersion "1.0.0.8"
+#define MyAppVersion GetStringFileInfo('build32\Release\mzimeja.ime',"FileVersion")
 #define MyAppPublisher "Katayama Hirofumi MZ"
 
 [Setup]
