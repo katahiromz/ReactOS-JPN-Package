@@ -1,3 +1,13 @@
-These font files not Windows stuffs.
+﻿# ReactOS日本語パッケージ
 
-I used unitettc32.exe to split a TTC file and merge the TTF files.
+このソフトウェアは、ReactOSに日本語フォントと日本語IMEをインストールします。
+
+このソフトのフォントは、Windowsのものではありません。
+
+---
+
+# ReactOS JPN Package
+
+This software will install Japanese fonts and/or Japanese IME into ReactOS.
+
+The fonts in this software are not Windows fonts.
