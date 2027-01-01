@@ -19,9 +19,11 @@ DefaultGroupName={#MyAppName}
 CreateAppDir=yes
 LicenseFile=LICENSE.txt
 OutputDir=.
-OutputBaseFilename=reactos-jpn-setup-{#MyAppVersion}
+OutputBaseFilename=reactos-jpn-setup32-{#MyAppVersion}
 Compression=lzma
 SolidCompression=yes
+VersionInfoVersion={#MyAppVersion}
+VersionInfoTextVersion={#MyAppVersion}
 UninstallRestartComputer=yes
 AlwaysRestart=yes
 
