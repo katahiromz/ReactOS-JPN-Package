@@ -34,3 +34,5 @@ x64
 lib*.a
 .ninja*
 *.ninja
+*.db
+*.opendb
