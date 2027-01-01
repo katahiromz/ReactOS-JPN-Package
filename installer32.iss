@@ -34,7 +34,7 @@ Name: ime; Description: "Install Japanese IME"; Flags: restart; Types: full
 
 [Files]
 Source: "build32\Release\ime_setup32.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
-Source: "build32\Release\mzimeja.ime"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
+Source: "build32\Release\mzimeja.ime"; DestDir: "{app}\x86"; Flags: ignoreversion; Components: ime
 Source: "build32\Release\imepad.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
 Source: "build32\Release\dict_compile.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
 Source: "build32\Release\verinfo.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
