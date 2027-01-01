@@ -41,10 +41,10 @@ Source: "build32\Release\verinfo.exe"; DestDir: "{app}"; Flags: ignoreversion; C
 Source: "mzimeja\README_ja.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "mzimeja\ChangeLog.txt"; DestDir: "{app}"; Flags: ignoreversion
-Source: "mzimeja\res\basic.dic"; DestDir: "{app}\res"; Flags: ignoreversion; Components: ime
-Source: "mzimeja\res\name.dic"; DestDir: "{app}\res"; Flags: ignoreversion; Components: ime
-Source: "mzimeja\res\kanji.dat"; DestDir: "{app}\res"; Flags: ignoreversion; Components: ime
-Source: "mzimeja\res\radical.dat"; DestDir: "{app}\res"; Flags: ignoreversion; Components: ime
+Source: "mzimeja\res\basic.dic"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
+Source: "mzimeja\res\name.dic"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
+Source: "mzimeja\res\kanji.dat"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
+Source: "mzimeja\res\radical.dat"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
 Source: "build\Release\font_setup.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: fonts
 Source: "reg\eng-locale.reg"; DestDir: "{app}"; Flags: ignoreversion; Components: fonts
 Source: "reg\jpn-locale.reg"; DestDir: "{app}"; Flags: ignoreversion; Components: fonts
