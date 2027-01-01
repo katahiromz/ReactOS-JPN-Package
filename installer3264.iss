@@ -26,8 +26,6 @@ VersionInfoVersion={#MyAppVersion}
 VersionInfoTextVersion={#MyAppVersion}
 UninstallRestartComputer=yes
 AlwaysRestart=yes
-UninstallRestartComputer=yes
-AlwaysRestart=yes
 ArchitecturesAllowed=x86 x64
 ArchitecturesInstallIn64BitMode=x64
 
