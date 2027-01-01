@@ -64,8 +64,8 @@ Name: "{group}\Uninstall"; Filename: "{uninstallexe}"
 
 [Run]
 Filename: "{app}\font_setup.exe"; Parameters: "/i"; Components: fonts
-Filename: "{app}\ime_setup.exe"; Parameters: "/i"; Components: ime
+Filename: "{app}\ime_setup32.exe"; Parameters: "/i"; Components: ime
 
 [UninstallRun]
 Filename: "{app}\font_setup.exe"; Parameters: "/u"; Components: fonts
-Filename: "{app}\ime_setup.exe"; Parameters: "/u"; Components: ime
+Filename: "{app}\ime_setup32.exe"; Parameters: "/u"; Components: ime
