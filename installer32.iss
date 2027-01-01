@@ -47,7 +47,7 @@ Source: "mzimeja\res\basic.dic"; DestDir: "{app}"; Flags: ignoreversion; Compone
 Source: "mzimeja\res\name.dic"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
 Source: "mzimeja\res\kanji.dat"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
 Source: "mzimeja\res\radical.dat"; DestDir: "{app}"; Flags: ignoreversion; Components: ime
-Source: "build\Release\font_setup.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: fonts
+Source: "build\Release\font_setup32.exe"; DestDir: "{app}"; Flags: ignoreversion; Components: fonts
 Source: "reg\eng-locale.reg"; DestDir: "{app}"; Flags: ignoreversion; Components: fonts
 Source: "reg\jpn-locale.reg"; DestDir: "{app}"; Flags: ignoreversion; Components: fonts
 Source: "fonts\msgothic.ttc"; DestDir: "{fonts}"; FontInstall: "ÇlÇr ÉSÉVÉbÉN"; Components: fonts
@@ -65,9 +65,9 @@ Name: "{group}\ChangeLog.txt"; Filename: "{app}\ChangeLog.txt"
 Name: "{group}\Uninstall"; Filename: "{uninstallexe}"
 
 [Run]
-Filename: "{app}\font_setup.exe"; Parameters: "/i"; Components: fonts
+Filename: "{app}\font_setup32.exe"; Parameters: "/i"; Components: fonts
 Filename: "{app}\ime_setup32.exe"; Parameters: "/i"; Components: ime
 
 [UninstallRun]
-Filename: "{app}\font_setup.exe"; Parameters: "/u"; Components: fonts
+Filename: "{app}\font_setup32.exe"; Parameters: "/u"; Components: fonts
 Filename: "{app}\ime_setup32.exe"; Parameters: "/u"; Components: ime
